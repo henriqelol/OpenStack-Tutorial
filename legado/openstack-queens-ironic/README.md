@@ -1,3 +1,5 @@
+> ⚠️ **Conteúdo legado** — material de 2018–2019 (OpenStack Queens, Ubuntu 16.04), mantido como registro histórico. Versões, comandos e repositórios citados podem não funcionar mais. Para o conteúdo atual, veja o [OpenStack-Tutorial](../../README.md).
+
 # Instalação do OpenStack Ironic e Kolla-Ansible
 Este documento apresenta os links conforme foi implementado passo a passo a instalação do [**Openstack Ironic**](https://docs.openstack.org/ironic/latest/) e [**Openstack Kolla-Ansible**](https://docs.openstack.org/kolla-ansible/latest/).
 
@@ -16,8 +18,8 @@ Vagrant - *Versão 2.2.1*.
 >>*Toda instalação de ambiente foi através de acesso SSH -X*.
 ***
 
-### [Ambientes criados no VirtualBox/Vagrant](https://github.com/henriqelol/Openstack/blob/master/vagrant_virtualbox.md)
-Para criações das VMs, utilizou-se o [**VAGRANT**](https://github.com/henriqelol/Openstack/blob/master/vagrant_virtualbox.md) ou [**VIRTUALBOX**](https://github.com/henriqelol/Openstack/blob/master/vagrant_virtualbox.md), para entender sua instalação, configuração e passos basta acessar o link e seguir os passos apresentados:
+### [Ambientes criados no VirtualBox/Vagrant](vagrant_virtualbox.md)
+Para criações das VMs, utilizou-se o [**VAGRANT**](vagrant_virtualbox.md) ou [**VIRTUALBOX**](vagrant_virtualbox.md), para entender sua instalação, configuração e passos basta acessar o link e seguir os passos apresentados:
 
 **Configurações das VMs: Controller/Compute/Block:**  
 Processador: 4 Núcleos; Memória: 10 GB; HD: 40GB, Placa de Rede 1: host-only (vboxnet0), brigde enp10f0.  

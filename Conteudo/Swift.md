@@ -37,4 +37,3 @@ openstack object create --name arquivo-texto name-container oi.txt
 ```
 
 </blockquote></details>
-<details><summary>Dashboard</summary><blockquote>

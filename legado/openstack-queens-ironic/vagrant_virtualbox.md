@@ -90,7 +90,7 @@ Para dúvidas, acesse a documentação do [VBoxManage](https://www.virtualbox.or
 [Tutorial 2](https://goo.gl/fp6zHw).  
 ***
 ### Configuração de Rede do Ambiente e Verificação de conectividade 
-Os seguintes passos podem ser encontrados no arquivo [README](https://github.com/henriqelol/Openstack), nos tópicos [Configuração de Rede do Ambiente](https://docs.openstack.org/install-guide/environment-networking.html) e [Verificação de conectividade](https://docs.openstack.org/install-guide/environment-networking-verify.html)·  
+Os seguintes passos podem ser encontrados no arquivo [README](README.md), nos tópicos [Configuração de Rede do Ambiente](https://docs.openstack.org/install-guide/environment-networking.html) e [Verificação de conectividade](https://docs.openstack.org/install-guide/environment-networking-verify.html)·  
 
 Os passos apresentados permite a criação do ambiente proposto, porém ainda sim o desenvolvedor fica preso a interface gráfica, caso não conheça os comandos necessários para a configuração do VirtualBox por linhas de comandos
 

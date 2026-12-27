@@ -1,19 +1,19 @@
 ## Instalação do ambiente de testes com DevStack e Vagrant
 
-Para instação do ansible é necessario saber quais Openstack existem, como e onde pode ser instalado.
+Antes de instalar, vale conhecer as principais formas de implantar o OpenStack e onde cada uma se encaixa.
 
 - [DevStack](https://docs.openstack.org/devstack) é um conjunto de scripts para implantar um ambiente OpenStack de teste
   no Ubuntu, CentOS ou Fedora. É o mais indicado para aprendizado por ser fácil de instalar e usar, além de ser
   altamente personalizável.
 
 - [Packstack](https://wiki.openstack.org/wiki/Packstack) é uma ferramenta de instalação OpenStack projetada para o Red
-  Hat Enterprise Linux e o CentOS. É mais indicado para ambientes de produção em larga escala.
+  Hat Enterprise Linux e o CentOS. É voltado para provas de conceito (PoC) e laboratórios, não para produção.
 
 - [Kolla](https://wiki.openstack.org/wiki/Kolla) é uma ferramenta para implantar e gerenciar contêineres do OpenStack
-  usando o Docker. É projetado para implantar e gerenciar contêineres OpenStack usando o Docker. As variações do Kolla
+  usando o Docker. As variações do Kolla
   são kolla, kolla-ansible e kolla-kubernetes.
 
-Para o tutorial e estudo eu utilizo o DevStack por ser mais simples e a fácil para aprendizado e instalação, basicamente
+Para o tutorial e estudo eu utilizo o DevStack por ser mais simples e fácil para aprendizado e instalação, basicamente
 é necessario executar o script de instalação no shell script e ele faz tudo automático.
 
 > Para servidor de produção você vai fazer uma instalação distribuída em vários servidores físicos, distribuindo a
@@ -27,7 +27,8 @@ O DevStack pode ser instalado no Fedora, Ubuntu e CentOS, mas antes alguns ponto
 fortemente verificados:
 
 1. Instale o DevStack em uma VM, e não em seu sistema principal.
-2. Foi usado o Ubuntu 20.04 no tutorial, utilize versões similar ou acima da versão Ubuntu 14.04.
+2. Este tutorial foi escrito com Ubuntu 18.04/20.04. As versões atuais do DevStack pedem **Ubuntu 22.04 ou 24.04**:
+   se for começar agora, use a box `ubuntu/jammy64` ou `ubuntu/noble64` no Vagrantfile abaixo.
 3. Utilize as configurações recomendadas ou se possivel maior:
    | | |  
    | ------------ | --------- |

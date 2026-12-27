@@ -1,3 +1,5 @@
+> ⚠️ **Conteúdo legado** — material de 2019 (OpenStack Rocky, CentOS 7), mantido como registro histórico. Versões, comandos e repositórios citados podem não funcionar mais. Para o conteúdo atual, veja o [OpenStack-Tutorial](../../README.md).
+
 # Packstack
 **Instalação do Openstack com o [Packstack](https://github.com/nu11secur1ty/Install-Cloud-Platform-with-OpenStack-in-RHEL-CentOS-7/blob/master/install_Openstack.md) no Centos 07**
 
@@ -27,4 +29,4 @@ error.sh
 ~~~
 packstack --answer-file /root/13.04.16.conf
 ~~~
-![](https://github.com/henriqelol/Packstack/blob/master/OpenStack.png)
+![](OpenStack.png)
