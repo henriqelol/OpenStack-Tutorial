@@ -80,7 +80,7 @@ export OS_IDENTITY_API_VERSION=3
 Para verificar se deu certo, verifique se o sistema encontra as variaveis com o comando `env | grep OS_`. Caso sim,
 execute novamente o comando `openstack service list`.
 
-![](/Conte%C3%BAdo/Images/openstack-services-list.png)
+![](Images/openstack-services-list.png)
 
 **Dica**
 

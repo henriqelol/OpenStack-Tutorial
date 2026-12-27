@@ -17,7 +17,7 @@ https://cdimage.ubuntu.com/releases/focal/release/.
 
 - Images > Create Image > Image Details > Create Image
 &nbsp;
-![](/Conte%C3%BAdo/Images/image.png)
+![](Images/image.png)
 </blockquote></details>
 
 <details><summary>Linha de comando</summary><blockquote>

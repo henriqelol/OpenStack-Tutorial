@@ -14,7 +14,7 @@ OpenStack.
 - Networks > Create Network > Network | Subnet | Subnet Details > Create Network
 &nbsp;
 
-![](/Conte%C3%BAdo/Images/CreateNetwork.png)
+![](Images/CreateNetwork.png)
 
 >Não esqueça de marcar a rede como Shared caso queira ligar com o roteador ou compartilhar.
 </blockquote></details>
@@ -34,7 +34,7 @@ openstack subnet create --network name-network --subnet-range 10.9.7.0/24 name-s
 - Routers > Create Router > Router Configurations > Create Router
 &nbsp;
 
-![](/Conte%C3%BAdo/Images/CreateRouter.png)
+![](Images/CreateRouter.png)
 </blockquote></details>
 
 <details><summary>Linha de comando</summary><blockquote>
@@ -53,7 +53,7 @@ openstack router create name-router
 - Routers > Selecione a rota escolhida > Add Interface > Select Subnet > Submit
 &nbsp;
 
-![](/Conte%C3%BAdo/Images/AddInterface.png)
+![](Images/AddInterface.png)
 
 </blockquote></details>
 

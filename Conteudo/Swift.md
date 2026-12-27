@@ -11,11 +11,11 @@ altamente escalável.
 
 - Objeto Store > Container > + Container
 
-![](/Conte%C3%BAdo/Images/CreateContainer.png)
+![](Images/CreateContainer.png)
 
 É possivel posteriormente incluir pastas ou arquivos dentro do container.
 
-![](/Conte%C3%BAdo/Images/DetailsContainer.png)
+![](Images/DetailsContainer.png)
 
 </blockquote></details>
 <details><summary>Linha de comando</summary><blockquote>
@@ -37,4 +37,3 @@ openstack object create --name arquivo-texto name-container oi.txt
 ```
 
 </blockquote></details>
-<details><summary>Dashboard</summary><blockquote>

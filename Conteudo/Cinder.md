@@ -8,7 +8,7 @@ O Cinder é responsavel por providenciar dispositivos de armazenamento para sere
 
 - Volumes > Volumes > Create Volume > Informations About Volume > Create Volume
 
-    ![](/Conte%C3%BAdo/Images/CreateVolume.png)
+    ![](Images/CreateVolume.png)
 
 </blockquote></details>
 
@@ -38,7 +38,7 @@ Você pode atachar volumes com instancias, para isto realize os passos abaixos
 
     Na instancia que deseja atachar o volume, clique em `Attach Volume`, selecione o volume e em `Attach Volume` novamente. Pronto, o volume já se encontra atachado na instancia.
 
-    ![](/Conte%C3%BAdo/Images/AttachVolume.png)
+    ![](Images/AttachVolume.png)
 
     Caso queira verificar, acesse a instancia e verifique o campo volume.
 

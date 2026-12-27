@@ -24,12 +24,12 @@ um security group especifico;.
 <details><summary>Dashboard</summary><blockquote>
 
 - Networks > Security Groups > Create Security Group > name > Create Security Group
-  ![](/Conte%C3%BAdo/Images/NewSecurityGroup.png)
+  ![](Images/NewSecurityGroup.png)
 
 Após criar
 
 - Networks > Security Groups > Botton Manage Rules > Add Rule > Add
-  ![](/Conte%C3%BAdo/Images/addrule.png)
+  ![](Images/addrule.png)
   &nbsp;
 
 </blockquote></details>
@@ -71,12 +71,12 @@ quando criado no openstack é a sua chave publica e pode ser inserido nas suas v
 
 - Compute > Key Pairs > Create Key Pair > Key Pair Name | Key Type > Create Key Pair
 
-  ![](/Conte%C3%BAdo/Images/CreateKeyPar.png)
+  ![](Images/CreateKeyPar.png)
 
 **Importando chave ssh**
 
 - Compute > Key Pairs > Import Public Key > Key Pair Name | Key Type | Escolher Arquivo > Import Public Key
-  ![](/Conte%C3%BAdo/Images/ImportKeyPairs.png)
+  ![](Images/ImportKeyPairs.png)
   &nbsp;
 
 </blockquote></details>
@@ -114,7 +114,7 @@ openstack keypair show {{ID ou Name}}
 
 Os flavors são uma maneira de definir as VCPUs, RAM e espaço em disco usados por uma instância. Por default já existem alguns flavors pré-construídos durante a instalação do devstack.
 
-![](/Conte%C3%BAdo/Images/Flavors.png)
+![](Images/Flavors.png)
 
 Um ponto interessante é que para as ações em relação ao Flavor é necessário acessar a parte admin do devstack e os defaults tem uma nomeclatura referente as suas configurações.
 
@@ -127,7 +127,7 @@ quando criado no openstack é a sua chave publica e pode ser inserido nas suas v
 
 - Compute > Flavor > Create Flavor > Flavor Information > Create Flavor
 
-![](/Conte%C3%BAdo/Images/CreateFlavor.png)
+![](Images/CreateFlavor.png)
 
 </blockquote></details>
 <details><summary>Linha de comando</summary><blockquote>
@@ -162,27 +162,27 @@ de um roteador, a criação de um grupo de segurança e como adicionar um par de
 
 Aba Details
 
-![](/Conte%C3%BAdo/Images/LaunchInstance.png)
+![](Images/LaunchInstance.png)
 
 Aba Source
 
-![](/Conte%C3%BAdo/Images/SourceFlavor.png)
+![](Images/SourceFlavor.png)
 
 Aba Flavor
 
-![](/Conte%C3%BAdo/Images/FlavorInstance.png)
+![](Images/FlavorInstance.png)
 
 Aba Networks
 
-![](/Conte%C3%BAdo/Images/NetworkInstance.png)
+![](Images/NetworkInstance.png)
 
 Aba Security Groups
 
-![](/Conte%C3%BAdo/Images/SecurityGroupsInstance.png)
+![](Images/SecurityGroupsInstance.png)
 
 Aba Key Pair
 
-![](/Conte%C3%BAdo/Images/KeyPairInstance.png)
+![](Images/KeyPairInstance.png)
 
 Clique em Launch Instance e aguarde finalizar o processo de criação de uma instancia. Um ip se torna fixo para a
 instancia criada, assim como um volume que será utilizado para a vm. O Status final da instancia deve ser active.
@@ -228,7 +228,7 @@ Para alocar um IP flutuante, vamos seguir os passos:
    2.1. Verifique se o campo **Pool** está definido como External, clique em Allocate IP para adicionar esse endereço IP
    flutuante para uso.
 
-![](/Conte%C3%BAdo/Images/CreateFloatingIPs.png)
+![](Images/CreateFloatingIPs.png)
 
 3. Relacione IP à instância clicando no botão Associate no canto direito.
 
