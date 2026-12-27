@@ -4,7 +4,7 @@ O Horizon providencia uma interface gráfica para os usuários acessarem, provis
 
 Ao acessar o dashboard, uma tela similar a imagem abaixo será apresentada.
 
-![](/Conteudo/Images/dashboard2.png)
+![](Images/dashboard2.png)
 
 ## O que devemos saber ? O que é possivel fazer ?
 

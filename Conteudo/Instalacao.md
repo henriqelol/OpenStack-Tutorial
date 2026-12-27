@@ -208,11 +208,11 @@ $ ./stack.sh
 Ao finalizar você terá uma tela similar a imagem abaixo:
 &nbsp;
 
-![](/Conte%C3%BAdo/Images/finished.png)
+![](Images/finished.png)
 
 Para acessar o dashboard acesso o basta pegar o endereço ip e inserir no seu browser.
 
-![](/Conte%C3%BAdo/Images/dashboard.png)
+![](Images/dashboard.png)
 
 Caso queira verificar a quantidade de consumo, basta executar o comando:
 ```
