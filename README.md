@@ -1,6 +1,7 @@
 # OpenStack-Tutorial
 
 ![OpenStack](https://img.shields.io/badge/OpenStack-DevStack-ED1944?logo=openstack&logoColor=white)
+[![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 
 A hands-on introduction to OpenStack: from a local DevStack environment to creating networks, instances and volumes
 through both the Horizon dashboard and the command line.
@@ -72,3 +73,9 @@ available.
 
 Corrections, updated commands and new topics are welcome. Please open an
 [issue](https://github.com/henriqelol/OpenStack-Tutorial/issues) or submit a pull request.
+
+## License
+
+This work is licensed under the [Creative Commons Attribution 4.0 International License](LICENSE) (CC BY 4.0). You
+are free to share and adapt it, including for commercial purposes, as long as you give appropriate credit and indicate
+if changes were made.
