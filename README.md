@@ -1,85 +1,69 @@
-<div align="center">
-
-# ☁️ OpenStack-Tutorial
-
-**OpenStack na prática, em português, do zero ao primeiro servidor na sua própria nuvem.**
+# OpenStack-Tutorial
 
 ![OpenStack](https://img.shields.io/badge/OpenStack-DevStack-ED1944?logo=openstack&logoColor=white)
-![Idioma](https://img.shields.io/badge/idioma-pt--BR-009C3B)
-![Vagrant](https://img.shields.io/badge/Vagrant-VirtualBox-1868F2?logo=vagrant&logoColor=white)
+![Language](https://img.shields.io/badge/content-Portuguese%20(pt--BR)-009C3B)
 
-</div>
+A hands-on introduction to OpenStack, written in Brazilian Portuguese: from a local DevStack environment to creating
+networks, instances and volumes through both the Horizon dashboard and the command line.
 
----
+## About
 
-> *Isso não é uma documentação.* São as minhas anotações de estudo, escritas de forma simples e direta, para ajudar
-> quem está começando.
+OpenStack is a set of open-source services for building and operating private and public Infrastructure-as-a-Service
+(IaaS) clouds. Its official documentation is extensive, but material in Portuguese remains scarce. This repository
+collects my study notes in a practical, step-by-step format for Portuguese-speaking readers who are getting started.
 
-## 👋 Sobre
+It is not a replacement for the [official documentation](https://docs.openstack.org/), which should be the reference
+for production deployments.
 
-Este repositório nada mais é do que o compartilhamento do meu conhecimento sobre OpenStack, onde apresentarei com
-base nos meus estudos, tutoriais e vídeos, deixando claro que este não é uma documentação, tutorial ou algo do gênero,
-logo escrevo de maneira simples, direta e tentando passar alguns pontos que talvez ajudem outras pessoas.
+## Contents
 
-Openstack nada mais é do que um conjunto de softwares de código aberto que permite criar e gerenciar nuvens privadas
-de infraestrutura como serviço (IaaS). Uma definição para o Openstack é que ele é um emaranhado de coisas que permite
-você criar e gerenciar nuvens públicas e privadas. Apesar de ter uma enorme documentação e muito conteúdo sobre,
-conteúdos em português ainda são muito limitados e um tutorial por completo de como criar a sua nuvem da maneira que
-você quer, não existe, assim como não existe almoço grátis.
+The guides are meant to be followed in order: set up the environment first, then work through each service using the
+dashboard and the CLI.
 
-Além da [documentação](https://docs.openstack.org/api-quick-start/) oficial e prática, essa
-[playlist de vídeos](https://www.youtube.com/watch?v=deiPxC8SOZk&list=PL0zspxm7AK_DsypYjkFVEU7ZxPn5gReK) e esses dois
-materiais [1](https://www.gta.ufrj.br/grad/15_1/openstack/index.html),
-[2](https://www.freecodecamp.org/portuguese/news/tutorial-do-openstack-administre-sua-nuvem-privada-curso-completo/)
-sobre OpenStack foram minha base de conhecimento sobre e eu super recomendo.
-
-## 🚀 Bora começar do zero?
-
-O que é, o que ele faz e demais coisas conceituais técnicas ~~e chatas~~, basta dar uma olhada no conceito na
-[Wikipedia](https://pt.wikipedia.org/wiki/Openstack).
-
-### Como são organizados nos servidores?
-
-![Infraestrutura Openstack](https://www.freecodecamp.org/portuguese/news/content/images/2022/08/openstack.svg)
-
-Já manja dos conceitos? Então Let's Go!
-
-## 📚 Conteúdo
-
-Siga na ordem: primeiro sobe o ambiente, depois explora cada serviço criando recursos pelo **dashboard** e pela
-**linha de comando**.
-
-| # | Tópico | O que você vai ver |
+| # | Topic | Covers |
 | --- | --- | --- |
-| 1 | [Introdução](Conteudo/Introducao.md) | O que é o OpenStack e para que serve |
-| 2 | [Instalação](Conteudo/Instalacao.md) | Ambiente de testes com DevStack, Vagrant e VirtualBox |
-| 3 | [Componentes](Conteudo/Componentes.md) | Visão geral dos serviços e como eles se conversam |
-| 4 | [Horizon](Conteudo/Horizon.md) | O dashboard e o mapa dos seus menus |
-| 5 | [Keystone](Conteudo/Keystone.md) | Projetos, usuários, papéis e o catálogo de serviços |
-| 6 | [Glance](Conteudo/Glance.md) | Imagens de disco |
-| 7 | [Neutron](Conteudo/Neutron.md) | Redes, roteadores e interfaces |
-| 8 | [Nova](Conteudo/Nova.md) | Grupos de segurança, chaves, flavors, instâncias e IPs flutuantes |
-| 9 | [Swift](Conteudo/Swift.md) | Containers e objetos |
-| 10 | [Cinder](Conteudo/Cinder.md) | Volumes e como anexá-los às instâncias |
-| 11 | [Heat](Conteudo/Heat.md) | Orquestração (em construção) |
+| 1 | [Introduction](Conteudo/Introducao.md) | What OpenStack is and what it is used for |
+| 2 | [Installation](Conteudo/Instalacao.md) | Test environment with DevStack, Vagrant and VirtualBox |
+| 3 | [Components](Conteudo/Componentes.md) | Overview of the services and how they interact |
+| 4 | [Horizon](Conteudo/Horizon.md) | The dashboard and its menu structure |
+| 5 | [Keystone](Conteudo/Keystone.md) | Projects, users, roles and the service catalog |
+| 6 | [Glance](Conteudo/Glance.md) | Disk images |
+| 7 | [Neutron](Conteudo/Neutron.md) | Networks, routers and interfaces |
+| 8 | [Nova](Conteudo/Nova.md) | Security groups, key pairs, flavors, instances and floating IPs |
+| 9 | [Swift](Conteudo/Swift.md) | Object storage containers and objects |
+| 10 | [Cinder](Conteudo/Cinder.md) | Block storage volumes and attaching them to instances |
+| 11 | [Heat](Conteudo/Heat.md) | Orchestration (in progress) |
 
-## 🗄️ Legado
+## Requirements
 
-Materiais mais antigos, mantidos como registro. Versões e repositórios citados podem não funcionar mais.
+To follow the installation guide you need a host able to run a virtual machine with at least 2 CPU cores, 8 GB of
+memory and 60 GB of disk, with VirtualBox and Vagrant installed. Current DevStack releases require Ubuntu 22.04 or
+24.04 inside the VM.
 
-| Material | Época | Conteúdo |
+## Legacy material
+
+Earlier work, kept for reference. The versions and repositories it relies on may no longer be available.
+
+| Material | Period | Contents |
 | --- | --- | --- |
-| [OpenStack Queens + Ironic](legado/openstack-queens-ironic/README.md) | 2018–2019 | Instalação manual, serviço por serviço, em VMs com Vagrant/VirtualBox (controller, compute e block), incluindo bare metal com Ironic |
-| [Packstack no CentOS 7](legado/packstack-centos7/README.md) | 2019 | Instalação *all-in-one* com Packstack (Rocky) |
+| [OpenStack Queens and Ironic](legado/openstack-queens-ironic/README.md) | 2018–2019 | Manual, service-by-service installation on Vagrant/VirtualBox VMs (controller, compute and block nodes), including bare metal provisioning with Ironic |
+| [Packstack on CentOS 7](legado/packstack-centos7/README.md) | 2019 | All-in-one installation with Packstack (Rocky) |
 
-## 🗺️ Próximos passos
+## Further reading
 
-- [ ] Heat: primeiro template de orquestração
-- [ ] Exemplos de ponta a ponta (subir uma aplicação web na nuvem criada)
-- [ ] Atualizar a instalação para Ubuntu 22.04/24.04
+- [OpenStack documentation](https://docs.openstack.org/)
+- [DevStack documentation](https://docs.openstack.org/devstack/latest/)
+- [OpenStack course, in Portuguese (YouTube playlist)](https://www.youtube.com/watch?v=deiPxC8SOZk&list=PL0zspxm7AK_DsypYjkFVEU7ZxPn5gReK)
+- [OpenStack overview by GTA/UFRJ, in Portuguese](https://www.gta.ufrj.br/grad/15_1/openstack/index.html)
+- [OpenStack tutorial on freeCodeCamp, in Portuguese](https://www.freecodecamp.org/portuguese/news/tutorial-do-openstack-administre-sua-nuvem-privada-curso-completo/)
 
-## 🤝 Contribuindo
+## Roadmap
 
-Achou um erro, um comando que mudou ou quer complementar algum tópico? Abra uma
-[issue](https://github.com/henriqelol/OpenStack-Tutorial/issues) ou mande um PR. Conteúdo sobre OpenStack em português
-ainda é raro, e toda ajuda conta.
+- Heat: a first orchestration template
+- End-to-end examples, such as deploying a web application on the new cloud
+- Update the installation guide for Ubuntu 22.04/24.04
+
+## Contributing
+
+Corrections, updated commands and new topics are welcome. Please open an
+[issue](https://github.com/henriqelol/OpenStack-Tutorial/issues) or submit a pull request.
