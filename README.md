@@ -1,67 +1,72 @@
 # OpenStack-Tutorial
 
 ![OpenStack](https://img.shields.io/badge/OpenStack-DevStack-ED1944?logo=openstack&logoColor=white)
-![Language](https://img.shields.io/badge/content-Portuguese%20(pt--BR)-009C3B)
 
-A hands-on introduction to OpenStack, written in Brazilian Portuguese: from a local DevStack environment to creating
-networks, instances and volumes through both the Horizon dashboard and the command line.
+A hands-on introduction to OpenStack: from a local DevStack environment to creating networks, instances and volumes
+through both the Horizon dashboard and the command line.
 
 ## About
 
 OpenStack is a set of open-source services for building and operating private and public Infrastructure-as-a-Service
-(IaaS) clouds. Its official documentation is extensive, but material in Portuguese remains scarce. This repository
-collects my study notes in a practical, step-by-step format for Portuguese-speaking readers who are getting started.
+(IaaS) clouds. Its official documentation is comprehensive but can be hard to approach for beginners. This guide
+follows a practical, step-by-step path through the core services, using a single-node test environment.
 
-It is not a replacement for the [official documentation](https://docs.openstack.org/), which should be the reference
-for production deployments.
+It is a learning resource, not a production deployment guide. For production, refer to the
+[official OpenStack documentation](https://docs.openstack.org/).
 
 ## Contents
 
-The guides are meant to be followed in order: set up the environment first, then work through each service using the
-dashboard and the CLI.
+Follow the guides in order: set up the environment first, then work through each service.
 
-| # | Topic | Covers |
+| # | Guide | Covers |
 | --- | --- | --- |
-| 1 | [Introduction](Conteudo/Introducao.md) | What OpenStack is and what it is used for |
-| 2 | [Installation](Conteudo/Instalacao.md) | Test environment with DevStack, Vagrant and VirtualBox |
-| 3 | [Components](Conteudo/Componentes.md) | Overview of the services and how they interact |
-| 4 | [Horizon](Conteudo/Horizon.md) | The dashboard and its menu structure |
-| 5 | [Keystone](Conteudo/Keystone.md) | Projects, users, roles and the service catalog |
-| 6 | [Glance](Conteudo/Glance.md) | Disk images |
-| 7 | [Neutron](Conteudo/Neutron.md) | Networks, routers and interfaces |
-| 8 | [Nova](Conteudo/Nova.md) | Security groups, key pairs, flavors, instances and floating IPs |
-| 9 | [Swift](Conteudo/Swift.md) | Object storage containers and objects |
-| 10 | [Cinder](Conteudo/Cinder.md) | Block storage volumes and attaching them to instances |
-| 11 | [Heat](Conteudo/Heat.md) | Orchestration (in progress) |
+| 1 | [Introduction](docs/01-introduction.md) | What OpenStack is and what it is used for |
+| 2 | [Installation](docs/02-installation.md) | Test environment with DevStack, Vagrant and VirtualBox |
+| 3 | [Components](docs/03-components.md) | Overview of the core services and how they interact |
+| 4 | [Horizon](docs/04-horizon.md) | The dashboard and its structure |
+| 5 | [Keystone](docs/05-keystone.md) | CLI credentials, projects, users, groups and roles |
+| 6 | [Glance](docs/06-glance.md) | Disk images |
+| 7 | [Neutron](docs/07-neutron.md) | Networks, subnets and routers |
+| 8 | [Nova](docs/08-nova.md) | Security groups, key pairs, flavors, instances and floating IPs |
+| 9 | [Swift](docs/09-swift.md) | Object storage containers and objects |
+| 10 | [Cinder](docs/10-cinder.md) | Block storage volumes |
+| 11 | [Heat](docs/11-heat.md) | Orchestration (work in progress) |
 
 ## Requirements
 
-To follow the installation guide you need a host able to run a virtual machine with at least 2 CPU cores, 8 GB of
-memory and 60 GB of disk, with VirtualBox and Vagrant installed. Current DevStack releases require Ubuntu 22.04 or
-24.04 inside the VM.
+A host able to run a virtual machine with at least 2 CPU cores (4 recommended), 8 GB of memory and 60 GB of disk, with
+VirtualBox and Vagrant installed. The VM runs Ubuntu 22.04 or 24.04, as required by current DevStack releases. See
+[Installation](docs/02-installation.md) for details.
+
+## Repository structure
+
+```
+OpenStack-Tutorial/
+├── docs/          # The guides, numbered in reading order
+│   └── images/    # Screenshots used by the guides
+└── legacy/        # Earlier material, kept for reference
+```
 
 ## Legacy material
 
-Earlier work, kept for reference. The versions and repositories it relies on may no longer be available.
+Earlier work, kept for historical reference. The versions and package repositories it relies on may no longer be
+available.
 
 | Material | Period | Contents |
 | --- | --- | --- |
-| [OpenStack Queens and Ironic](legado/openstack-queens-ironic/README.md) | 2018–2019 | Manual, service-by-service installation on Vagrant/VirtualBox VMs (controller, compute and block nodes), including bare metal provisioning with Ironic |
-| [Packstack on CentOS 7](legado/packstack-centos7/README.md) | 2019 | All-in-one installation with Packstack (Rocky) |
+| [OpenStack Queens and Ironic](legacy/openstack-queens-ironic/README.md) | 2018–2019 | Manual, service-by-service installation on Vagrant/VirtualBox VMs (controller, compute and block nodes), including bare metal provisioning with Ironic |
+| [Packstack on CentOS 7](legacy/packstack-centos7/README.md) | 2019 | All-in-one installation with Packstack (Rocky) |
 
 ## Further reading
 
 - [OpenStack documentation](https://docs.openstack.org/)
 - [DevStack documentation](https://docs.openstack.org/devstack/latest/)
-- [OpenStack course, in Portuguese (YouTube playlist)](https://www.youtube.com/watch?v=deiPxC8SOZk&list=PL0zspxm7AK_DsypYjkFVEU7ZxPn5gReK)
-- [OpenStack overview by GTA/UFRJ, in Portuguese](https://www.gta.ufrj.br/grad/15_1/openstack/index.html)
-- [OpenStack tutorial on freeCodeCamp, in Portuguese](https://www.freecodecamp.org/portuguese/news/tutorial-do-openstack-administre-sua-nuvem-privada-curso-completo/)
+- [OpenStack command-line client reference](https://docs.openstack.org/python-openstackclient/latest/)
 
 ## Roadmap
 
 - Heat: a first orchestration template
 - End-to-end examples, such as deploying a web application on the new cloud
-- Update the installation guide for Ubuntu 22.04/24.04
 
 ## Contributing
 
